@@ -1,0 +1,17 @@
+# 5–10 minute demo (keyless version)
+1. Introduce the school outreach problem and local AI approach.
+2. Enter K12 B2B Sales, choose Public snapshot, click Find posts & commenters. Open actual posts and explain that results are related public-index examples, with estimated dates.
+3. Show the supplied visible commenter links and the editable records. Explain incomplete coverage and authorisation. Add a permitted commenter record if available.
+4. Confirm authorised use, click Analyze commenters & rank. Show Ollama status, score explanations, unassessed entries and original post traceability.
+5. Export CSV and JSON. Show Python backend, public_search.py, engine.py and the frontend.
+6. Demonstrate live Tavily search for other phrases (no key required, rate-limited), or browser/manual mode if the provider is unavailable, manual comment collection or authorised imports, and compliant production provider integration. Do not claim full comment extraction or live profile access.
+
+
+## V4 — Commenter analysis before ranking
+Optional `comment_text` is preserved per source post (CSV column / JSON commenter field). Each unique profile retains all distinct supplied comments and post links. Ollama first compares each comment with a topic-specific reference and generic engagement reference using cosine similarity; the margin is transformed using 100/(1+exp(-10*margin)). The profile comment-topic score is the mean of available comment scores. Then the existing contrastive professional profile rank is computed independently: generic interest or a relevant comment alone cannot establish professional qualifications. Missing professional evidence leaves score and rank blank; missing comment text leaves comment-topic score blank. The analysis table includes every unique commenter, with evidence and comment details; the ranking table sorts assessed profiles. CSV and JSON include comment text, source, topic scores and analysis. Use only authorised records; avoid contact details.
+
+Snapshot: six of the eleven existing commenters have newly added paraphrased comment summaries (not verbatim), sourced from the NAVNEET TOPTECH and Priya Degala public previews linked in the dataset; the remaining five have no supplied comment text. Four profiles have professional context, seven remain unassessed. Synthetic demo comments are explicitly fictional. The app does not automatically fetch comments from LinkedIn. Actual Ollama inference and live search require local testing.
+
+
+## V5 — Commenter details during post discovery
+Before running Ollama, each discovered post displays a table with Name, Profile URL, Role, Organisation, Location and Bio, one row per unique profile URL per post. Missing fields display Not available. Live discovery matches the existing partial snapshot or an optional authorised CSV/JSON upload by canonical post URL; uploaded records take precedence for matching posts. Select the file and confirm authorised use before clicking Find posts & commenters. No commenter records are sent to Tavily. Unmatched posts show an explicit no-records notice; add authorised details using the expandable editor. Six pipe-separated fields are accepted, plus optional seventh comment text. Duplicate comments can remain in separate editor lines; the preview shows one person per row. AI analysis and final ranking run separately; CSV export now includes bio. No automatic LinkedIn profile or comment retrieval is implemented.

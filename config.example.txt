@@ -1,0 +1,8 @@
+# Optional environment variables (set in your shell before running app.py)
+OLLAMA_MODEL=embeddinggemma
+OLLAMA_URL=http://127.0.0.1:11434
+PORT=8000
+NO_BROWSER=0
+
+# Optional only; leave unset for free keyless search. Never commit a real key.
+# TAVILY_API_KEY=

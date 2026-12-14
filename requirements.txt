@@ -1,0 +1,2 @@
+# Python 3.10+ standard library only. No pip dependencies.
+# External runtime: Ollama with the embeddinggemma model (ollama pull embeddinggemma).

@@ -1,0 +1,3 @@
+# V5 test report
+
+25 automated Python tests passed (mock search and Ollama, actual loopback backend API). JavaScript syntax check passed. Chromium UI with mocked fetch passed: five posts, eleven snapshot commenter rows, six column headings, profile link, display before ranking, duplicate rows merged in preview, empty state, no JS errors. Direct browser navigation to loopback was blocked by environment policy; browser UI test used injected local HTML/CSS/JS and mocked fetch instead. Actual Tavily network, Ollama inference and Windows execution require local verification. No automatic LinkedIn extraction or completeness claim.

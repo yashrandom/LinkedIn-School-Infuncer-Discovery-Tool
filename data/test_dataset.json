@@ -1,0 +1,218 @@
+{
+  "notice": "Synthetic non-person fixtures. Reserved example.invalid URLs are not LinkedIn links. Dates are fixed test values, not live recency.",
+  "posts": [
+    {
+      "post_url": "https://example.invalid/posts/1",
+      "author": "Test author 01 (fixture)",
+      "date": "2025-01-10",
+      "snippet": "K12 B2B Sales: building partnerships with school leaders.",
+      "commenters": [
+        {
+          "name": "Test subject 01 (fixture)",
+          "profile_url": "https://example.invalid/profiles/1",
+          "role": "School consultant",
+          "organisation": "",
+          "location": "",
+          "bio": "Advises multiple K-12 schools on strategy and works with school principals.",
+          "comment_text": "I advise schools on procurement and work with principals to evaluate curriculum partnerships."
+        },
+        {
+          "name": "Test subject 02 (fixture)",
+          "profile_url": "https://example.invalid/profiles/2",
+          "role": "Former principal",
+          "organisation": "",
+          "location": "",
+          "bio": "Previously led a K-12 school and now supports school leaders.",
+          "comment_text": "School leaders need evidence of educational outcomes before adopting a solution."
+        },
+        {
+          "name": "Test subject 05 (fixture)",
+          "profile_url": "https://example.invalid/profiles/5",
+          "role": "General retail sales executive",
+          "organisation": "",
+          "location": "",
+          "bio": "Sells consumer goods to retail stores, no school remit.",
+          "comment_text": "Interested, please share details."
+        }
+      ]
+    },
+    {
+      "post_url": "https://example.invalid/posts/2",
+      "author": "Test author 02 (fixture)",
+      "date": "2025-01-09",
+      "snippet": "K12 B2B Sales: understanding procurement in schools.",
+      "commenters": [
+        {
+          "name": "Test subject 01 (fixture)",
+          "profile_url": "https://example.invalid/profiles/1",
+          "role": "School consultant",
+          "organisation": "",
+          "location": "",
+          "bio": "Advises multiple K-12 schools on strategy and works with school principals.",
+          "comment_text": "I advise schools on procurement and work with principals to evaluate curriculum partnerships."
+        },
+        {
+          "name": "Test subject 03 (fixture)",
+          "profile_url": "https://example.invalid/profiles/3",
+          "role": "School network director",
+          "organisation": "",
+          "location": "",
+          "bio": "Oversees several schools and works with trustees.",
+          "comment_text": "Our network evaluates vendors across multiple schools."
+        },
+        {
+          "name": "Test subject 06 (fixture)",
+          "profile_url": "https://example.invalid/profiles/6",
+          "role": "Software engineer",
+          "organisation": "",
+          "location": "",
+          "bio": "Builds backend software for a logistics business.",
+          "comment_text": "Thanks for sharing."
+        }
+      ]
+    },
+    {
+      "post_url": "https://example.invalid/posts/3",
+      "author": "Test author 03 (fixture)",
+      "date": "2025-01-08",
+      "snippet": "K12 B2B Sales: developing school network relationships.",
+      "commenters": [
+        {
+          "name": "Test subject 04 (fixture)",
+          "profile_url": "https://example.invalid/profiles/4",
+          "role": "Education entrepreneur",
+          "organisation": "",
+          "location": "",
+          "bio": "Develops partnerships and services for multiple K-12 schools."
+        },
+        {
+          "name": "Test subject 07 (fixture)",
+          "profile_url": "https://example.invalid/profiles/7",
+          "role": "School trustee",
+          "organisation": "",
+          "location": "",
+          "bio": "Governs a school and participates in education investment decisions."
+        },
+        {
+          "name": "Test subject 01 (fixture)",
+          "profile_url": "https://example.invalid/profiles/1",
+          "role": "School consultant",
+          "organisation": "",
+          "location": "",
+          "bio": "Advises multiple K-12 schools on strategy and works with school principals.",
+          "comment_text": "I advise schools on procurement and work with principals to evaluate curriculum partnerships."
+        }
+      ]
+    },
+    {
+      "post_url": "https://example.invalid/posts/4",
+      "author": "Test author 04 (fixture)",
+      "date": "2025-01-07",
+      "snippet": "K12 B2B Sales: education consulting and outreach.",
+      "commenters": [
+        {
+          "name": "Test subject 02 (fixture)",
+          "profile_url": "https://example.invalid/profiles/2",
+          "role": "Former principal",
+          "organisation": "",
+          "location": "",
+          "bio": "Previously led a K-12 school and now supports school leaders.",
+          "comment_text": "School leaders need evidence of educational outcomes before adopting a solution."
+        },
+        {
+          "name": "Test subject 08 (fixture)",
+          "profile_url": "https://example.invalid/profiles/8",
+          "role": "University researcher",
+          "organisation": "",
+          "location": "",
+          "bio": "Researches chemistry at a university; school work not supplied."
+        },
+        {
+          "name": "Test subject 09 (fixture)",
+          "profile_url": "https://example.invalid/profiles/9",
+          "role": "",
+          "organisation": "",
+          "location": "",
+          "bio": "",
+          "comment_text": "Interested."
+        }
+      ]
+    },
+    {
+      "post_url": "https://example.invalid/posts/5",
+      "author": "Test author 05 (fixture)",
+      "date": "2025-01-06",
+      "snippet": "K12 B2B Sales: selling services to K-12 institutions.",
+      "commenters": [
+        {
+          "name": "Test subject 03 (fixture)",
+          "profile_url": "https://example.invalid/profiles/3",
+          "role": "School network director",
+          "organisation": "",
+          "location": "",
+          "bio": "Oversees several schools and works with trustees.",
+          "comment_text": "Our network evaluates vendors across multiple schools."
+        },
+        {
+          "name": "Test subject 04 (fixture)",
+          "profile_url": "https://example.invalid/profiles/4",
+          "role": "Education entrepreneur",
+          "organisation": "",
+          "location": "",
+          "bio": "Develops partnerships and services for multiple K-12 schools."
+        },
+        {
+          "name": "Test subject 07 (fixture)",
+          "profile_url": "https://example.invalid/profiles/7",
+          "role": "School trustee",
+          "organisation": "",
+          "location": "",
+          "bio": "Governs a school and participates in education investment decisions."
+        }
+      ]
+    },
+    {
+      "post_url": "https://example.invalid/posts/6",
+      "author": "Test author 06 (fixture)",
+      "date": "2025-01-05",
+      "snippet": "K12 B2B Sales: older fixture about school partnerships.",
+      "commenters": [
+        {
+          "name": "Test subject 05 (fixture)",
+          "profile_url": "https://example.invalid/profiles/5",
+          "role": "General retail sales executive",
+          "organisation": "",
+          "location": "",
+          "bio": "Sells consumer goods to retail stores, no school remit.",
+          "comment_text": "Interested, please share details."
+        }
+      ]
+    },
+    {
+      "post_url": "https://example.invalid/posts/7",
+      "author": "Test author 07 (fixture)",
+      "date": "2025-01-04",
+      "snippet": "School technology: classroom platform partnerships.",
+      "commenters": [
+        {
+          "name": "Test subject 01 (fixture)",
+          "profile_url": "https://example.invalid/profiles/1",
+          "role": "School consultant",
+          "organisation": "",
+          "location": "",
+          "bio": "Advises multiple K-12 schools on strategy and works with school principals.",
+          "comment_text": "I advise schools on procurement and work with principals to evaluate curriculum partnerships."
+        },
+        {
+          "name": "Test subject 06 (fixture)",
+          "profile_url": "https://example.invalid/profiles/6",
+          "role": "Software engineer",
+          "organisation": "",
+          "location": "",
+          "bio": "Builds backend software for a logistics business.",
+          "comment_text": "Thanks for sharing."
+        }
+      ]
+    }
+  ]
+}
